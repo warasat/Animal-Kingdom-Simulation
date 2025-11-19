@@ -1,0 +1,12 @@
+//import Animal from "./animal.js";
+// import Mammal from "./mammal.js";
+// import Bird from "./bird.js";
+// import Lion from "./lion.js";
+import Eagle from "./eagleSubChildClass.js";
+// import Shark from "./sharkSubChildClass.js";
+const a = new Eagle("Shaheen", 5, 2.4);
+a.eat();
+a.sleep();
+a.describe();
+a.fly();
+a.makeSound("high");
